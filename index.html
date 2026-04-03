@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nuestro Jardín 🌷</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(#ffd6e7,#fff);
+text-align:center;
+overflow-x:hidden;
+}
+
+/* LOGIN */
+#login{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:url("https://images.unsplash.com/photo-1520637836862-4d197d17c97a") center/cover;
+color:white;
+}
+
+input,textarea{
+padding:12px;
+border-radius:15px;
+border:none;
+margin:10px;
+width:80%;
+max-width:400px;
+}
+
+button{
+padding:12px 25px;
+border-radius:25px;
+border:none;
+background:#ff4da6;
+color:white;
+font-size:16px;
+}
+
+#contenido{display:none;padding:20px;}
+
+section{
+background:white;
+margin:20px;
+padding:20px;
+border-radius:20px;
+box-shadow:0 0 15px rgba(0,0,0,0.1);
+}
+
+iframe{
+width:90%;
+height:200px;
+border-radius:15px;
+border:none;
+margin:8px 0;
+}
+
+/* CORAZONES */
+.corazon{
+position:fixed;
+animation:subir 6s linear infinite;
+}
+
+@keyframes subir{
+0%{transform:translateY(100vh);}
+100%{transform:translateY(-10vh);}
+}
+
+#carta, #mensajeSecreto{display:none;}
+
+</style>
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="login">
+<h1>Bienvenida Mariangel 🌷</h1>
+<p>Nuestra fecha especial 💕</p>
+<input type="password" id="pass" placeholder="Ingresa la contraseña">
+<button onclick="entrar()">Entrar</button>
+</div>
+
+<div id="contenido">
+
+<h1>🌷 Nuestro Jardín Eterno 💖</h1>
+
+<h3>Aquí tu Luna que siempre te acompaña 🤍</h3>
+
+<!-- BOTÓN SECRETO -->
+<button onclick="mostrarSecreto()" style="
+background:#fff;
+color:#ff4da6;
+border:2px solid #ff4da6;
+margin-top:15px;">
+🤍 Ábreme si me amas 🤍
+</button>
+
+<p id="mensajeSecreto" style="
+margin-top:20px;
+font-size:18px;">
+Mariangel,<br><br>
+Si llegaste hasta aquí es porque sigues
+eligiéndonos todos los días.<br><br>
+Eres mi casualidad favorita,
+mi lugar seguro,
+mi hogar.<br><br>
+Gracias por existir conmigo.<br><br>
+Siempre tuya,<br>
+<b>Tu Luna 🌙</b>
+</p>
+
+<section>
+<h2>⏳ Nuestro tiempo juntas</h2>
+<p id="contador"></p>
+</section>
+
+<section>
+<h2>💌 Carta para ti</h2>
+<button onclick="abrirCarta()">Abrir carta</button>
+<p id="carta">
+Mariangel,<br>
+Amarte ha sido el lugar más bonito donde he vivido.<br>
+Gracias por existir conmigo,<br>
+por enseñarme que el amor también florece suave.<br><br>
+Siempre tuya,<br>
+<b>Tu Luna 🌙</b>
+</p>
+</section>
+
+<section>
+<h2>🎵 Nuestras canciones</h2>
+<iframe src="https://www.youtube.com/embed/cNGjD0VG4R8"></iframe>
+<iframe src="https://www.youtube.com/embed/6L4KW2FiT8k"></iframe>
+<iframe src="https://www.youtube.com/embed/v3-9eDFDAFw"></iframe>
+<iframe src="https://www.youtube.com/embed/7XPmRUp_Yf4"></iframe>
+<iframe src="https://www.youtube.com/embed/c_lM7xRSUjc"></iframe>
+<iframe src="https://www.youtube.com/embed/m86SrMsjgP0"></iframe>
+<iframe src="https://www.youtube.com/embed/AN2l2umRi4c"></iframe>
+<iframe src="https://www.youtube.com/embed/lZthgjSN9n0"></iframe>
+</section>
+
+<section>
+<h2>📸 Nuestros recuerdos</h2>
+<p>Aquí viven nuestros momentos más bonitos 🤍</p>
+<a href="https://photos.app.goo.gl/oLWHgoeJ67weEd636" target="_blank">
+<button>🌷 Ver nuestras fotos 🌷</button>
+</a>
+</section>
+
+<section>
+<h2>🌸 Tus poemas</h2>
+
+<p><b>Amarte lleva tu nombre</b><br>
+Amarte fue encontrar paz, es mirar un atardecer y entender que no hace falta más nada, que el alma también puede teñirse de colores.<br>
+Amarte fue escuchar las olas del mar, una sinfonía pura, hecho de calma y de eternidad.<br>
+Amarte en la cercanía y en la lejanía sigue siendo lo mejor que he podido hacer.<br>
+Porque amarte, simplemente… Lleva tu nombre.<br><i>— Tu Luna</i></p>
+
+<p><b>Si en algún momento no sabes qué hacer</b><br>
+Búscame en el silencio, hazme tuya y envuélveme en tu amor como la brisa que acaricia sin prisa.<br>
+Alimenta mi alma con la dulzura de tu voz, endulza mis días con tu presencia, con esa ternura que aún me nombra.<br>
+Y si alguna vez no sabes qué hacer, envíame un atardecer.<br>
+<i>— Tu Luna</i></p>
+
+<p><b>Tatuaje sin tinta</b><br>
+Te convertiste en mi tatuaje sin tinta, en la marca invisible que mi piel guarda sin mostrar.<br>
+Fuiste mi primera vez en tantas cosas, mi risa más sincera, mi refugio.<br>
+Te llevo tatuada en la piel y en la mente, en los silencios donde antes solo había ruido.<br>
+Contigo aprendí que el amor no entiende de excusas, que el reloj puede detenerse incluso cuando dos almas se miran, que la brisa se vuelve suave y no golpea y el mundo se vuelve serenidad.<br>
+<i>— Tu Luna</i></p>
+
+<textarea id="poema" placeholder="Escribe otro poema..."></textarea>
+<br>
+<button onclick="guardarPoema()">Guardar poema</button>
+<div id="listaPoemas"></div>
+</section>
+
+<section>
+<h2>📔 Nuestro recuerdo</h2>
+<textarea id="recuerdo" placeholder="Mariangel escribe un recuerdo aquí..."></textarea>
+<br>
+<button onclick="guardarRecuerdo()">Guardar recuerdo</button>
+<div id="listaRecuerdos"></div>
+</section>
+
+<section>
+<h2>✨ Sueños juntas</h2>
+<ul style="list-style:none;">
+<li>🐶 Tener un perrito</li>
+<li>✈️ Viajar a nuevas ciudades y pueblitos</li>
+<li>🏍️ Montar cuatrimotos</li>
+<li>🏕️ Acampar</li>
+<li>🍷 Cena romántica</li>
+</ul>
+</section>
+
+<script>
+function entrar(){
+if(pass.value==="020921"){
+login.style.display="none";
+contenido.style.display="block";
+corazones();
+}
+}
+
+const inicio=new Date("2021-09-02");
+const hoy=new Date();
+const dias=Math.floor((hoy-inicio)/(1000*60*60*24));
+contador.innerText="Llevamos "+dias+" días juntas 💖";
+
+function abrirCarta(){ carta.style.display="block"; }
+
+function mostrarSecreto(){ mensajeSecreto.style.display="block"; }
+
+function corazones(){
+setInterval(()=>{
+let c=document.createElement("div");
+c.className="corazon";
+c.style.left=Math.random()*100+"vw";
+c.innerHTML="💖";
+c.style.fontSize=(20+Math.random()*30)+"px";
+document.body.appendChild(c);
+setTimeout(()=>c.remove(),6000);
+},500);
+}
+
+/* POEMAS */
+function guardarPoema(){
+let lista=JSON.parse(localStorage.getItem("poemas")||"[]");
+lista.push(poema.value);
+localStorage.setItem("poemas",JSON.stringify(lista));
+mostrarPoemas();
+poema.value="";
+}
+function mostrarPoemas(){
+let lista=JSON.parse(localStorage.getItem("poemas")||"[]");
+listaPoemas.innerHTML=lista.map(p=>"<p>💗 "+p+"</p>").join("");
+}
+mostrarPoemas();
+
+/* RECUERDOS */
+function guardarRecuerdo(){
+let lista=JSON.parse(localStorage.getItem("recuerdos")||"[]");
+lista.push(recuerdo.value);
+localStorage.setItem("recuerdos",JSON.stringify(lista));
+mostrarRecuerdos();
+recuerdo.value="";
+}
+function mostrarRecuerdos(){
+let lista=JSON.parse(localStorage.getItem("recuerdos")||"[]");
+listaRecuerdos.innerHTML=lista.map(r=>"<p>🤍 "+r+"</p>").join("");
+}
+mostrarRecuerdos();
+
+</script>
+</body>
+</html>
